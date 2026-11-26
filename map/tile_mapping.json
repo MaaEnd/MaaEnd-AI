@@ -989,6 +989,16 @@
     "h": 160,
     "infer_margin": 64
   },
+  "Map02Base__r00_c18": {
+    "base_class": "Map02Base",
+    "row": 0,
+    "col": 18,
+    "x": 2880,
+    "y": 0,
+    "w": 96,
+    "h": 160,
+    "infer_margin": 64
+  },
   "Map02Base__r01_c00": {
     "base_class": "Map02Base",
     "row": 1,
@@ -1166,6 +1176,16 @@
     "x": 2720,
     "y": 160,
     "w": 160,
+    "h": 160,
+    "infer_margin": 64
+  },
+  "Map02Base__r01_c18": {
+    "base_class": "Map02Base",
+    "row": 1,
+    "col": 18,
+    "x": 2880,
+    "y": 160,
+    "w": 96,
     "h": 160,
     "infer_margin": 64
   },
@@ -1349,6 +1369,16 @@
     "h": 160,
     "infer_margin": 64
   },
+  "Map02Base__r02_c18": {
+    "base_class": "Map02Base",
+    "row": 2,
+    "col": 18,
+    "x": 2880,
+    "y": 320,
+    "w": 96,
+    "h": 160,
+    "infer_margin": 64
+  },
   "Map02Base__r03_c00": {
     "base_class": "Map02Base",
     "row": 3,
@@ -1526,6 +1556,16 @@
     "x": 2720,
     "y": 480,
     "w": 160,
+    "h": 160,
+    "infer_margin": 64
+  },
+  "Map02Base__r03_c18": {
+    "base_class": "Map02Base",
+    "row": 3,
+    "col": 18,
+    "x": 2880,
+    "y": 480,
+    "w": 96,
     "h": 160,
     "infer_margin": 64
   },
@@ -1709,6 +1749,16 @@
     "h": 160,
     "infer_margin": 64
   },
+  "Map02Base__r04_c18": {
+    "base_class": "Map02Base",
+    "row": 4,
+    "col": 18,
+    "x": 2880,
+    "y": 640,
+    "w": 96,
+    "h": 160,
+    "infer_margin": 64
+  },
   "Map02Base__r05_c00": {
     "base_class": "Map02Base",
     "row": 5,
@@ -1886,6 +1936,16 @@
     "x": 2720,
     "y": 800,
     "w": 160,
+    "h": 160,
+    "infer_margin": 64
+  },
+  "Map02Base__r05_c18": {
+    "base_class": "Map02Base",
+    "row": 5,
+    "col": 18,
+    "x": 2880,
+    "y": 800,
+    "w": 96,
     "h": 160,
     "infer_margin": 64
   },
@@ -2069,6 +2129,16 @@
     "h": 160,
     "infer_margin": 64
   },
+  "Map02Base__r06_c18": {
+    "base_class": "Map02Base",
+    "row": 6,
+    "col": 18,
+    "x": 2880,
+    "y": 960,
+    "w": 96,
+    "h": 160,
+    "infer_margin": 64
+  },
   "Map02Base__r07_c00": {
     "base_class": "Map02Base",
     "row": 7,
@@ -2246,6 +2316,16 @@
     "x": 2720,
     "y": 1120,
     "w": 160,
+    "h": 160,
+    "infer_margin": 64
+  },
+  "Map02Base__r07_c18": {
+    "base_class": "Map02Base",
+    "row": 7,
+    "col": 18,
+    "x": 2880,
+    "y": 1120,
+    "w": 96,
     "h": 160,
     "infer_margin": 64
   },
@@ -2429,6 +2509,16 @@
     "h": 160,
     "infer_margin": 64
   },
+  "Map02Base__r08_c18": {
+    "base_class": "Map02Base",
+    "row": 8,
+    "col": 18,
+    "x": 2880,
+    "y": 1280,
+    "w": 96,
+    "h": 160,
+    "infer_margin": 64
+  },
   "Map02Base__r09_c00": {
     "base_class": "Map02Base",
     "row": 9,
@@ -2606,6 +2696,16 @@
     "x": 2720,
     "y": 1440,
     "w": 160,
+    "h": 160,
+    "infer_margin": 64
+  },
+  "Map02Base__r09_c18": {
+    "base_class": "Map02Base",
+    "row": 9,
+    "col": 18,
+    "x": 2880,
+    "y": 1440,
+    "w": 96,
     "h": 160,
     "infer_margin": 64
   },
@@ -2789,6 +2889,16 @@
     "h": 160,
     "infer_margin": 64
   },
+  "Map02Base__r10_c18": {
+    "base_class": "Map02Base",
+    "row": 10,
+    "col": 18,
+    "x": 2880,
+    "y": 1600,
+    "w": 96,
+    "h": 160,
+    "infer_margin": 64
+  },
   "Map02Base__r11_c00": {
     "base_class": "Map02Base",
     "row": 11,
@@ -2966,6 +3076,16 @@
     "x": 2720,
     "y": 1760,
     "w": 160,
+    "h": 160,
+    "infer_margin": 64
+  },
+  "Map02Base__r11_c18": {
+    "base_class": "Map02Base",
+    "row": 11,
+    "col": 18,
+    "x": 2880,
+    "y": 1760,
+    "w": 96,
     "h": 160,
     "infer_margin": 64
   },
@@ -3149,6 +3269,16 @@
     "h": 160,
     "infer_margin": 64
   },
+  "Map02Base__r12_c18": {
+    "base_class": "Map02Base",
+    "row": 12,
+    "col": 18,
+    "x": 2880,
+    "y": 1920,
+    "w": 96,
+    "h": 160,
+    "infer_margin": 64
+  },
   "Map02Base__r13_c00": {
     "base_class": "Map02Base",
     "row": 13,
@@ -3326,6 +3456,16 @@
     "x": 2720,
     "y": 2080,
     "w": 160,
+    "h": 160,
+    "infer_margin": 64
+  },
+  "Map02Base__r13_c18": {
+    "base_class": "Map02Base",
+    "row": 13,
+    "col": 18,
+    "x": 2880,
+    "y": 2080,
+    "w": 96,
     "h": 160,
     "infer_margin": 64
   },
@@ -3509,6 +3649,16 @@
     "h": 160,
     "infer_margin": 64
   },
+  "Map02Base__r14_c18": {
+    "base_class": "Map02Base",
+    "row": 14,
+    "col": 18,
+    "x": 2880,
+    "y": 2240,
+    "w": 96,
+    "h": 160,
+    "infer_margin": 64
+  },
   "Map02Base__r15_c00": {
     "base_class": "Map02Base",
     "row": 15,
@@ -3686,6 +3836,16 @@
     "x": 2720,
     "y": 2400,
     "w": 160,
+    "h": 160,
+    "infer_margin": 64
+  },
+  "Map02Base__r15_c18": {
+    "base_class": "Map02Base",
+    "row": 15,
+    "col": 18,
+    "x": 2880,
+    "y": 2400,
+    "w": 96,
     "h": 160,
     "infer_margin": 64
   },
@@ -3869,6 +4029,16 @@
     "h": 160,
     "infer_margin": 64
   },
+  "Map02Base__r16_c18": {
+    "base_class": "Map02Base",
+    "row": 16,
+    "col": 18,
+    "x": 2880,
+    "y": 2560,
+    "w": 96,
+    "h": 160,
+    "infer_margin": 64
+  },
   "Map02Base__r17_c00": {
     "base_class": "Map02Base",
     "row": 17,
@@ -4049,6 +4219,16 @@
     "h": 160,
     "infer_margin": 64
   },
+  "Map02Base__r17_c18": {
+    "base_class": "Map02Base",
+    "row": 17,
+    "col": 18,
+    "x": 2880,
+    "y": 2720,
+    "w": 96,
+    "h": 160,
+    "infer_margin": 64
+  },
   "Map02Base__r18_c00": {
     "base_class": "Map02Base",
     "row": 18,
@@ -4226,6 +4406,16 @@
     "x": 2720,
     "y": 2880,
     "w": 160,
+    "h": 96,
+    "infer_margin": 64
+  },
+  "Map02Base__r18_c18": {
+    "base_class": "Map02Base",
+    "row": 18,
+    "col": 18,
+    "x": 2880,
+    "y": 2880,
+    "w": 96,
     "h": 96,
     "infer_margin": 64
   }
